@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+</head>
+<body>
+    <h1>Formulaire</h1>
+    <!-- <form action="traitement.php"> -->
+    <!-- <form method="post"> -->
+    <form autocomplete="on">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" required placeholder="Entrez votre nom ..."> <br><br>
+        <label for="prenom">Prenom :</label>
+        <input type="text" id="prenom" required placeholder="Entrez votre prenom ..."> <br><br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" required placeholder="Entrez votre email ..."> <br><br>
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" required placeholder="Entrez votre mot de passe ..."> <br><br>
+        <label for="age">Age :</label>
+        <input type="number" id="age" required placeholder="Entrez votre age ..."> <br><br>
+        <label for="date">Date de naissance :</label>
+        <input type="date" id="date" required> <br><br>
+        <label for="couleur">Couleur préférée :</label>
+        <input type="color" id="couleur" required> <br><br>
+        <label for="fichier">Choisir un fichier :</label>
+        <input type="file" id="fichier" required> <br><br>
+        <label for="heure">Heure :</label>
+        <input type="time" id="heure" required> <br><br>
+        <label for="date_heure">Date et heure :</label>
+        <input type="datetime-local" id="date_heure" required> <br><br>
+        <label>
+            <input type="radio" name="sexe" value="Masculin"> Masculin
+        </label>
+        <label>
+            <input type="radio" name="sexe" value="Féminin" checked> Féminin
+        </label>
+        <br><br>
+        <label>
+            <input type="checkbox" name="languages" value="html"> HTML
+        </label>
+        <label>
+            <input type="checkbox" name="languages" value="CSS"> CSS
+        </label>
+        <label>
+            <input type="checkbox" name="languages" value="JS" checked> JAVASCRIPT
+        </label>
+        <label>
+            <input type="checkbox" name="languages" value="PHP"> PHP
+        </label>
+        <label>
+            <input type="checkbox" name="languages" value="PYTHPON" checked> PYTHON
+        </label>
+        <br><br>
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="6" cols="" required placeholder="Entrez votre message ..."></textarea>
+        <br><br>
+        <label for="nationalite">Nationalité :</label>
+        <select id="nationalite" name="nationalite" multiple>
+            <option value="congo">Congolaise</option>
+            <option value="us">Américaine</option>
+            <option value="rw">Rwandaise</option>
+            <option value="br" selected>Burundaise</option>
+            <option value="fr">Française</option>
+        </select>
+        <br><br>
+        <label for="ville">Ville d'origine :</label>
+        <select>
+            <optgroup label="Province du Nord Kivu">
+                <option value="goma">Goma</option>
+                <option value="bunia">Bunia</option>
+                <option value="butembo">Butembo</option>
+                <option value="beni">Beni</option>
+            </optgroup>
+            <optgroup label="Province du Sud Kivu">
+                <option value="bukavu">Bukavu</option>
+                <option value="uvira">Uvira</option>
+                <option value="baraka">Baraka</option>
+                <option value="kalehe">Kalehe</option>
+            </optgroup>
+            <optgroup label="Province du Maniema">
+                <option value="kindu">Kindu</option>
+                <option value="kalima">Kalima</option>
+                <option value="kasongo">Kasongo</option>
+                <option value="kabambare">Kabambare</option>
+            </optgroup>
+            <optgroup label="Province du Tanganyika">
+                <option value="kalemie">Kalemie</option>
+                <option value="kabalo">Kabalo</option>
+                <option value="nyunzu">Nyunzu</option>
+                <option value="manono">Manono</option>
+            </optgroup>
+            <optgroup label="Province du Haut Katanga">
+                <option value="lubumbashi">Lubumbashi</option>
+                <option value="kolwezi">Kolwezi</option>
+                <option value=" Likasi">Likasi</option>
+                <option value="kasumbalesa">Kasumbalesa</option>
+            </optgroup>
+        </select>
+        <br><br>
+        <input type="submit" value="Envoyer">
+        <button type="reset">Réinitialiser</button>
+        <button type="submit">SOUMETTRE</button>
+        <button type="button">RIEN FAIRE</button>
+        <!-- <input type="text" id="nom" name="nom" value="" placeholder="Entrez votre nom"> -->
+    </form>
+</body>
+</html>
